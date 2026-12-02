@@ -1,0 +1,19 @@
+# 环境变量
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# 本地生成物
+/moderation_graph.png
+*.log
+
+# 系统文件
+.DS_Store
